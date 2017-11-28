@@ -1,1 +1,1 @@
-<li><a href>Git 처음 설정</a></li>
+<li><a href=https://github.com/nepoehtrood/neposrepo/wiki/Git-tutorial>Git 처음 설정</a></li>
