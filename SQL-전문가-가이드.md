@@ -44,7 +44,7 @@
 <a href=https://github.com/nepoehtrood/neposrepo/wiki/3-1-4.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-IO-%EC%9B%90%EB%A6%AC>3-1-4. 데이터베이스 I/O 원리</a><br>
 <h3>3-2. Lock과 트랜젝션 동시성 제어</h3>
 <a href=https://github.com/nepoehtrood/neposrepo/wiki/3-2-1.-Lock>3-2-1. Lock</a><br>
-<a href=>3-2-2. 트랜잭션</a><br>
+<a href=https://github.com/nepoehtrood/neposrepo/wiki/3-2-2.-Transaction>3-2-2. 트랜잭션</a><br>
 <a href=>3-2-3. 동시성 제어</a><br>
 <h3>3-3. 옵티마이저 원리</h3>
 <a href=>3-3-1. 옵티마이저</a><br>
