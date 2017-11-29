@@ -38,7 +38,7 @@
 <a href=>2-3-3. 조인 수행 원리</a><br>
 <h2>3. SQL 고급 활용 및 튜닝</h2>
 <h3>3-1. 아키텍처 기반 튜닝 원리</h3>
-<a href=>3-1-1. 데이터베이스 아키텍처/a><br>
+<a href=>3-1-1. 데이터베이스 아키텍처</a><br>
 <a href=>3-1-2. SQL 파싱 부하</a><br>
 <a href=https://github.com/nepoehtrood/neposrepo/wiki/3-1-3.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-Call%EA%B3%BC-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%B6%80%ED%95%98>3-1-3. 데이터베이스 Call과 네트워크 부하</a><br>
 <a href=https://github.com/nepoehtrood/neposrepo/wiki/3-1-4.-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-IO-%EC%9B%90%EB%A6%AC>3-1-4. 데이터베이스 I/O 원리</a><br>
